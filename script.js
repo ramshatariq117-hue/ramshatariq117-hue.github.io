@@ -8,7 +8,7 @@ IMPORTANT:
 */
 const paintings = [
    {
-    image: "somethings-not-right.JPG",
+    image: "somethings-not-right.jpg",
     title: "Something's Not Right",
     status: "Available",
     price: "330 USD (Shipping included)",
