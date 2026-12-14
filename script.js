@@ -11,7 +11,7 @@ const paintings = [
     image: "somethings-not-right.jpg",
     title: "Something's Not Right",
     status: "Available",
-    price: "330 USD (Shipping included)",
+    price: "320 USD (Shipping included)",
     size: "12 × 18 inches",
     medium: "Acrylic on canvas",
     description: ""
