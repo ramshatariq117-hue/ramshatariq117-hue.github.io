@@ -8,6 +8,15 @@ IMPORTANT:
 */
 const paintings = [
    {
+    image: "somethings-not-right.JPG",
+    title: "Something's Not Right",
+    status: "Available",
+    price: "330 USD (Shipping included)",
+    size: "12 × 18 inches",
+    medium: "Acrylic on canvas",
+    description: ""
+  },
+   {
     image: "the-amber-hour.jpg",
     title: "The Amber Hour",
     status: "Available",
